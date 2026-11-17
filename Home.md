@@ -1,4 +1,4 @@
-# daily meeting 17.11.2026
+# Daily Scrum 17.11.2026
 
 _Jeu de carte sur la musique _
 
