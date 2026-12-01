@@ -1,5 +1,3 @@
-# Daily Scrum 17.11.2026
-
 _Jeu de carte sur la musique _
 
 ## Joel: 
