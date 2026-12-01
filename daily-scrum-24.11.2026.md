@@ -19,3 +19,5 @@ iago:
 Fait la semaine passée:liaison serveur
 Faire cette semaine:faire les cartes
 probleme renconres:rien
+
+# Après reflexion commentaire a faire(et en tete ) a faire pour les fichiers 
