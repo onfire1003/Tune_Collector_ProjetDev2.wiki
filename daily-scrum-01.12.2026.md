@@ -8,7 +8,7 @@ Problèmes rencontrés?:non
 # loic: 
 Fait la semaine passée:acceuil des cartes
 Faire cette semaine: ouvrir un pack
-probleme rencontrés:non
+probleme rencontrés: modelisation de la photo
 
 # Dylan:
 Fait la semaine passée:page d'accueil 
@@ -19,5 +19,5 @@ problème rencontré : aucun
 
 Fait la semaine passée: fais les cartes
 Faire cette semaine: finir de faire les cartes, enregistrer les cartes gagnées
-probleme renconres : pris plus de temps que prevu pour faire les cartes et j'ai plus de token :(
+probleme renconres : pris plus de temps que prevu pour faire les cartes
  
