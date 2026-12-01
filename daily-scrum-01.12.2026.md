@@ -15,7 +15,7 @@ Fait la semaine passée:page d'accueil
 Fait et à faire cette semaine : Consulter les crédits,page profil
 problème rencontré : aucun 
 
-# # ## iago:
+## iago:
 
 Fait la semaine passée: fais les cartes
 Faire cette semaine: finir de faire les cartes, enregistrer les cartes gagnées
